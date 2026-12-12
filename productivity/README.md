@@ -102,12 +102,12 @@ Connect your communication and project management tools for the best experience.
 
 # 生產力外掛程式
 
-一個主要為 [Cowork](https://claude.com/product/cowork)（Anthropic 的代理式桌面應用程式）設計的生產力外掛程式——不過它也適用於 Claude Code。任務管理、職場記憶，以及視覺化儀表板——Claude 會學習你的人员、專案和術語，讓它表現得像同事，而不是聊天機器人。
+一個主要為 [Cowork](https://claude.com/product/cowork)（Anthropic 的代理式桌面應用程式）設計的生產力外掛程式——不過它也適用於 Claude Code。任務管理、職場記憶，以及視覺化儀表板——Claude 會學習你的同事、專案和術語，讓它表現得像同事，而不是聊天機器人。
 
 ## 安裝方式
 
 ```
-claude plugin marketplace add anthropics/knowledge-work-plugins
+claude plugin marketplace add tboydar/anthropics-knowledge-work-plugins
 claude plugin install productivity@knowledge-work-plugins
 ```
 

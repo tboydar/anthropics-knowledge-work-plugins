@@ -1,5 +1,7 @@
 # Knowledge Work Plugins
 
+> **[繁體中文導覽](#知識工作外掛程式)**　此分支為 [Anthropic 的 Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) 加入中英對照。可以從 [生產力外掛](productivity/README.md#生產力外掛程式) 閱讀[任務管理](productivity/skills/task-management/SKILL.md#任務管理)和[記憶管理](productivity/skills/memory-management/SKILL.md#記憶管理)的實例。其他外掛的翻譯程度各異。
+
 Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claude.com/product/cowork), also compatible with [Claude Code](https://claude.com/product/claude-code).
 
 ## Why Plugins
