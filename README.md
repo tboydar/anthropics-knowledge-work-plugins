@@ -151,6 +151,18 @@ plugin-name/
 
 每個元件都以檔案為基礎——Markdown 與 JSON，不需要程式碼、基礎設施或建置步驟。
 
+## 本分支練習｜把一則便條拆成任務與記憶
+
+假設收到一句話，「北斗是庫存改版的代號，週一請核對十張盤點單，等倉管確認差異後再結案。」重新開啟工作階段時，哪幾件事還要記得？
+
+| 資訊 | 儲存位置 | 完成後怎麼處理 |
+| --- | --- | --- |
+| 週一核對十張盤點單 | 目前工作目錄的 `TASKS.md`，放在 `Active` | 核對完成後把這一項移到 `Done` 並加上日期 |
+| 等倉管確認差異 | `TASKS.md` 的 `Waiting On` | 收到確認前保持未完成 |
+| 北斗代表庫存改版 | 常用代號記在 `CLAUDE.md`，詳細專案背景另存 `memory/` | 結案時檢查代號是否仍常用，不必每天重抄 |
+
+交接時試問「北斗在等什麼？」答案應同時說出專案名稱與待確認事項。可對照[任務格式](productivity/skills/task-management/SKILL.md)、[記憶分層](productivity/skills/memory-management/SKILL.md)及 [Anthropic 的 Productivity 說明](https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/README.md)。
+
 ## 打造屬於您的外掛程式
 
 這些外掛程式是通用的起點。當您針對公司實際運作方式進行客製化後，它們會變得更加實用：
